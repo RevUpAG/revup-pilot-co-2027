@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Colombia Digital Market-Entry Pilot</title>
+<meta name="description" content="A 90-day digital pilot to test consumer demand in Colombia and decide the LatAm hub with real data.">
+<meta name="theme-color" content="#2d2b27">
+<link rel="icon" type="image/png" href="p/img/icon.png">
+<style>
+@font-face{font-family:"Cal Sans";src:url(p/fonts/cal-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Raleway;src:url(p/fonts/raleway-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--g:#2d2b27;--e:#d7f855;--stone:#6e6e5e;--perf:#01634c;--air:#f0efeb;--band:#8a8a7c;--line:#d9d8d1;
+  --display:"Cal Sans",system-ui,sans-serif;--body:Raleway,system-ui,sans-serif;--pad:max(20px,env(safe-area-inset-left,0px))}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--air);color:var(--g);font:300 18px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font:400 1em/1.02 var(--display);letter-spacing:-.03em;text-wrap:balance;margin:0}
+h3{font-size:24px;letter-spacing:-.02em;line-height:1.1}
+p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+b{font-weight:600}a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--perf);outline-offset:3px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:var(--pad)}
+section{padding-block:clamp(56px,8vw,104px)}
+.dark{background:var(--g);color:var(--air)}
+.green{background:var(--perf);color:var(--air)}
+.mut{color:var(--stone)}.dark .mut,.green .mut{color:#cfcfc4}
+.h2{font-size:clamp(38px,6vw,72px)}
+.h2 .t{color:var(--band)}.dark .h2 .t{color:#8f8f82}.green .h2 .t{color:#9ad1bd}
+.sub{font-size:19px;max-width:640px;margin-top:18px}
+.marker{display:flex;gap:22px;align-items:baseline;border-bottom:1px solid currentColor;padding-bottom:10px;margin-bottom:30px;font-size:15px;font-weight:500}
+.marker span:first-child{min-width:40px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 28px;border-radius:99px;background:var(--e);color:var(--g);font:600 17px/1.1 var(--body);text-decoration:none;transition:transform .18s}
+.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}}
+.hdr{position:sticky;top:0;z-index:50;height:64px;background:var(--air);border-bottom:1px solid var(--g)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:18px}
+.hdr img{height:30px;width:auto}
+.hdr .x{line-height:1.2;font-weight:600;font-size:15px;padding-left:16px;border-left:1px solid var(--band)}
+.nav{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
+@media(max-width:820px){.nav{display:none}}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.dark .card,.green .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+.card p{margin-top:10px}
+.tag{display:inline-block;font:600 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:var(--e);color:var(--g);margin-bottom:16px}
+.num{font:400 clamp(44px,6vw,68px)/1 var(--display);color:var(--e);letter-spacing:-.03em}
+.list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.dark .list li,.green .list li{border-color:rgba(255,255,255,.16)}
+.list li::before{content:"→";font-weight:600;color:var(--perf)}
+.dark .list li::before,.green .list li::before{color:var(--e)}
+/* hero */
+.hero{padding-top:clamp(40px,5vw,64px)}
+.photo img{width:100%;border-radius:22px;margin-top:44px}
+.hero h1{font-size:clamp(52px,9vw,116px)}
+.hero h1 .t{color:var(--band)}
+.kick{font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--perf);margin-bottom:22px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:36px}
+.stats b{display:block;font:400 40px/1 var(--display);letter-spacing:-.02em;margin-bottom:6px;font-weight:400}
+/* channels */
+.ch{display:grid;grid-template-columns:240px 1fr;border-top:1px solid rgba(255,255,255,.25)}
+.ch>div{padding:26px 16px 26px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.ch .n{font:400 28px/1.1 var(--display);color:var(--e)}
+.ch p{margin-top:8px;color:#cfcfc4}
+.ch .do{color:var(--air)}
+@media(max-width:820px){.ch{grid-template-columns:1fr}.ch .n{border-bottom:0;padding-bottom:0}.ch>div:not(.n){padding-top:10px}}
+/* timeline */
+.tl{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tl .card{border-top:6px solid var(--perf)}
+.src{font-size:14px;margin-top:18px}
+/* mix bars */
+.mix li{display:grid;grid-template-columns:130px 1fr 52px;align-items:center;gap:14px;padding:10px 0}
+.bar{height:14px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--e);border-radius:99px}
+/* price */
+.price{font:400 clamp(64px,10vw,120px)/1 var(--display);letter-spacing:-.01em;color:var(--e)}
+.price small{display:inline-block;white-space:nowrap;font:500 20px/1.2 var(--body);color:#cfcfc4;letter-spacing:0}
+.price.plus{font-size:clamp(38px,5vw,60px);margin-top:8px}
+/* clients */
+.cli{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.cli .card h3{font-size:34px}
+.flag{font-size:15px;font-weight:600;color:var(--perf)}
+.lang{font-weight:600;font-size:14px;text-decoration:none;border:1.5px solid var(--g);border-radius:99px;padding:6px 12px;margin-left:auto}
+.nav+.lang{margin-left:0}@media(max-width:820px){.nav+.lang{margin-left:auto}}
+footer{padding-block:40px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer img{height:28px;width:auto}
+
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.search{margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;max-width:720px}
+.q{display:flex;align-items:center;gap:12px;border:1.5px solid var(--g);border-radius:99px;padding:14px 20px;font-weight:500;min-height:56px}
+.q::before{content:"";width:16px;height:16px;border:2.5px solid var(--g);border-radius:50%;flex:none}
+.q span::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--perf);margin-left:2px;vertical-align:-3px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.search p{margin-top:14px;font-size:16px}
+.out{border:1.5px dashed currentColor;border-radius:22px;padding:28px}
+.note{font-size:14px;margin-top:22px;max-width:820px}
+.step{font:400 44px/1 var(--display);color:var(--perf)}.dark .step{color:var(--e)}
+.from{font:400 clamp(34px,4.4vw,52px)/1 var(--display);color:var(--e);margin:6px 0 4px}
+.from small{display:block;margin-top:8px;font:500 16px/1.2 var(--body);color:#cfcfc4}
+@media(prefers-reduced-motion:reduce){.q span::after{animation:none}}
+
+.wd{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center;margin-top:40px}
+.wd>.grid{margin-top:0!important}
+@media(max-width:820px){.wd{grid-template-columns:1fr}.ph{margin-inline:auto}}
+.ph{width:280px;border:10px solid #111;border-radius:42px;background:#fff;color:#1d1d1b;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);font:500 13px/1.35 var(--body)}
+.ph .bar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 10px;font-weight:600;font-size:12px}
+.ph .bar i{width:18px;height:2px;background:#1d1d1b;box-shadow:0 5px 0 #1d1d1b,0 -5px 0 #1d1d1b}
+.ph .tabs{display:flex;gap:6px;padding:0 12px 12px}
+.ph .tabs button{flex:1;border:0;border-radius:99px;padding:7px 0;font:600 11px/1 var(--body);background:#eeede8;color:#1d1d1b;cursor:pointer}
+.ph .tabs button[aria-pressed=true]{background:#1d1d1b;color:#fff}
+.ph .hero2{margin:0 12px;border-radius:18px;padding:22px 16px;color:#fff;background:var(--c);transition:background .6s;min-height:178px}
+.ph .hero2 b{display:block;font:400 25px/1.05 var(--display);letter-spacing:-.02em}
+.ph .hero2 span{display:block;margin-top:8px;font-size:12.5px}
+.ph .hero2 em{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;background:#fff;color:#1d1d1b;border-radius:99px;padding:9px 14px;font-size:12px}
+.ph .sw2{display:flex;gap:6px;padding:12px}
+.ph .sw2 i{flex:1;height:34px;border-radius:10px}
+.ph .loc{margin:0 12px 14px;border:1px solid #dddcd5;border-radius:14px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ph .loc small{display:block;color:#6e6e5e;font-size:11px}
+.ph .loc u{text-decoration:none;font-weight:600;font-size:11px;border:1.5px solid #1d1d1b;border-radius:99px;padding:6px 10px;white-space:nowrap}
+.phc{font-size:13px;margin-top:14px;max-width:280px;color:#cfcfc4}
+@media(max-width:820px){.phc{margin-inline:auto;text-align:center}}
+</style>
+</head>
+<body id="top">
+<header class="hdr"><div class="wrap">
+  <img src="p/img/revup-for-light-bg.webp" alt="RevUp Agency Group" width="120" height="30">
+  <span class="x">Prepared for Sherwin-Williams</span>
+  <nav class="nav" aria-label="Sections"><a href="#pilot">The pilot</a><a href="#timeline">Timeline</a><a href="#investment">Investment</a><a href="#next">Next steps</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="kick">01 · Proposal for Brad Kowalski</p>
+  <h1>Colombia Digital <span class="t">Market-Entry Pilot.</span></h1>
+  <p style="font:400 clamp(22px,3vw,32px)/1.1 var(--display);margin-top:14px">Prepared for Sherwin-Williams</p>
+  <p class="sub">Ninety days of real campaigns, real pages and real search data, so the decision about Colombia and a LatAm hub rests on <b>numbers, not opinions.</b></p>
+  <div class="ctas"><a class="btn" href="#understood">Start here ↓</a></div>
+  <div class="search" aria-hidden="true"><div class="q"><span id="q">pintura para exteriores</span></div><p class="mut">When someone in Colombia searches this, who shows up? The pilot answers it with data.</p></div>
+</div></section>
+<section class="dark" id="understood"><div class="wrap">
+  <div class="marker"><span>02</span><span>What we understood</span></div>
+  <h2 class="h2">A partner for 2027, <span class="t">not just someone to run ads.</span></h2>
+  <p class="sub">This is what we took from our conversation. Please correct anything we got wrong.</p>  <div class="grid g4" style="margin-top:44px"><div class="card"><h3>All business lines</h3><p>Retail stores, professional painters and contractors, DIY and e-commerce.</p></div><div class="card"><h3>No consumer market in Colombia yet</h3><p>Your presence there is small and mostly industrial. Opening the consumer market in 2027 is being evaluated. Nothing is decided.</p></div><div class="card"><h3>A LatAm hub</h3><p>One agency team supporting several markets from one place. Colombia is a candidate, not a decision.</p></div><div class="card"><h3>US experience matters</h3><p>We work with clients in the United States and in Colombia, in English and Spanish.</p></div></div>
+</div></section>
+<section id="opportunity"><div class="wrap">
+  <div class="marker"><span>03</span><span>The opportunity</span></div>
+  <h2 class="h2">Test demand online <span class="t">before you build anything.</span></h2>
+  <p class="sub">Colombia has a strong local leader with hundreds of stores. Matching that on the ground takes years and capital. Measuring demand online takes 90 days.</p>  <div class="grid g3" style="margin-top:44px"><div class="card"><h3>A leader built on stores</h3><p>Pintuco estimates its own share at about 45% of market value and plans to reach around 500 stores.<sup>1</sup></p></div><div class="card"><h3>Room to grow</h3><p>Paint use is about 3.7 litres per person per year in Colombia, against up to 6.5 in other countries of the region, according to Pintuco.<sup>2</sup></p></div><div class="card"><h3>Search is open ground</h3><p>People in Colombia already search for paint, coatings and contractors. Our first read is that Sherwin-Williams rarely shows up. Week 1 of the pilot measures it.</p></div></div>
+  <p class="mut note"><sup>1</sup> Company statements reported by La República and La Nota Económica. <sup>2</sup> Company statement reported by Portafolio. These are the companies' own figures, not independent research. Search visibility is a hypothesis until the week-1 audit.</p>
+</div></section>
+<section class="dark" id="about"><div class="wrap">
+  <div class="marker"><span>04</span><span>Who we are</span></div>
+  <h2 class="h2">Miami and Colombia, <span class="t">one team.</span></h2>
+  <p class="sub">RevUp Agency Group is a US company based in Miami with clients in the United States and Colombia. We work in English and Spanish and invoice from the US.</p>  <div class="grid g4" style="margin-top:44px"><div class="card"><h3>Based in Miami</h3><p>A US company. We invoice from the United States, in US dollars.</p></div><div class="card"><h3>USA and Colombia</h3><p>We run campaigns in both markets today.</p></div><div class="card"><h3>English and Spanish</h3><p>Your team in English, the Colombian customer in local Spanish.</p></div><div class="card"><h3>One team</h3><p>Paid media, web and SEO under one roof. One contact, one invoice.</p></div></div>
+</div></section>
+<section class="green" id="pilot"><div class="wrap">
+  <div class="marker"><span>05</span><span>The 90-day pilot</span></div>
+  <h2 class="h2">Four workstreams, <span class="t">one decision.</span></h2>
+  <p class="sub">Everything in the pilot is work we execute ourselves. At the end you have real numbers to decide whether Colombia should be the hub.</p>  <div class="grid g3" style="margin-top:44px"><div class="card"><h3>Paid media</h3><p>Demand tests by segment on Meta, Google and TikTok.</p></div><div class="card"><h3>Web</h3><p>Colombia landing pages that turn traffic into leads.</p></div><div class="card"><h3>SEO + GEO</h3><p>Sherwin-Williams in the searches Colombians already make, on Google and in AI answers.</p></div><div class="card"><h3>Google Business Profile</h3><p>Your current locations and distributors on Google Maps.</p></div><div class="card"><h3>Go / no-go report</h3><p>Should Colombia be the hub, with what budget and what structure.</p></div></div>
+</div></section>
+<section id="paid"><div class="wrap">
+  <div class="marker"><span>06</span><span>Paid media</span></div>
+  <h2 class="h2">Who wants Sherwin-Williams, <span class="t">and at what cost.</span></h2>
+  <p class="sub">Test campaigns in one or two key cities, split by segment so each one gets its own number.</p>
+  <div class="grid g2" style="margin-top:40px"><div class="card"><h3>What we do</h3><ul class="list" style="margin-top:14px"><li>Campaigns on Meta, Google and TikTok.</li><li>Three segments: professionals and contractors, DIY, industrial.</li><li>One or two cities, agreed with you before launch.</li><li>Weekly optimization. Ad accounts always belong to Sherwin-Williams.</li></ul></div><div class="card"><h3>What you get</h3><ul class="list" style="margin-top:14px"><li>Cost per lead or per visit, by segment and by city.</li><li>Which platform works for which audience.</li><li>Which messages get a response in Colombia.</li></ul></div></div>
+</div></section>
+<section class="dark" id="web"><div class="wrap">
+  <div class="marker"><span>07</span><span>Web</span></div>
+  <h2 class="h2">A place for the traffic <span class="t">to land.</span></h2>
+  <p class="sub">A site or landing pages built for Colombia, in local Spanish, one per segment.</p>
+  <div class="wd"><div><div class="ph" id="ph" style="--c:#b4532a">
+<div class="bar"><span>Sherwin-Williams Colombia</span><i></i></div>
+<div class="tabs"><button type="button" aria-pressed="true">Profesionales</button><button type="button" aria-pressed="false">Hogar</button><button type="button" aria-pressed="false">Industrial</button></div>
+<div class="hero2" aria-live="off"><b id="phh">Rinde más en cada obra.</b><span id="phs">Precios para pintores y contratistas, con asesoría técnica.</span><em id="phb">Pedir cotización →</em></div>
+<div class="sw2" aria-hidden="true"><i style="background:#e9dcc3"></i><i style="background:#c9a46b"></i><i style="background:#b4532a"></i><i style="background:#3f6b5c"></i><i style="background:#2f4a66"></i></div>
+<div class="loc"><div><b>Tu distribuidor más cercano</b><small>Ubicación, horario y teléfono</small></div><u>Cómo llegar</u></div>
+</div><p class="phc">Illustrative concept in Colombian Spanish, one page per segment. The final design follows your brand guidelines.</p></div><div class="grid"><div class="card"><h3>What we do</h3><ul class="list" style="margin-top:14px"><li>Landing pages written in Colombian Spanish.</li><li>Clear paths: request a quote, contact a rep, find a store or distributor.</li><li>Tracking on every form, call and click, connected to the campaigns.</li></ul></div><div class="card"><h3>What you get</h3><ul class="list" style="margin-top:14px"><li>Leads and quote requests you can follow up.</li><li>Conversion rate by segment.</li><li>Pages you own, ready to grow into a full site.</li></ul></div></div></div>
+</div></section>
+<section id="seo"><div class="wrap">
+  <div class="marker"><span>08</span><span>SEO + GEO</span></div>
+  <h2 class="h2">Be there <span class="t">when Colombia searches.</span></h2>
+  <p class="sub">Paint, coatings, industrial finishes, contractors: the searches already happen. We work to make Sherwin-Williams part of the answer.</p>
+  <div class="grid g2" style="margin-top:40px"><div class="card"><h3>What we do</h3><ul class="list" style="margin-top:14px"><li>Week-1 audit: where Sherwin-Williams appears today and who appears instead.</li><li>Keyword map from real Colombian search data.</li><li>Content and technical setup on the new pages.</li><li><span><b>GEO</b> (generative engine optimization): content structured so Sherwin-Williams can be cited in AI answers such as Google AI Overviews and ChatGPT.</span></li></ul></div><div class="card"><h3>What you get</h3><ul class="list" style="margin-top:14px"><li>A baseline and a monthly position report.</li><li>The list of searches worth competing for.</li><li>No guaranteed rankings or AI mentions: 90 days shows direction, not the ceiling.</li></ul></div></div>
+</div></section>
+<section class="dark" id="gbp"><div class="wrap">
+  <div class="marker"><span>09</span><span>Google Business Profile</span></div>
+  <h2 class="h2">Your current locations, <span class="t">on the map.</span></h2>
+  <p class="sub">The locations and distributors you already have in Colombia, visible in Google Maps and local searches.</p>
+  <div class="grid g2" style="margin-top:40px"><div class="card"><h3>What we do</h3><ul class="list" style="margin-top:14px"><li>Claim, verify and complete each profile.</li><li>Correct categories, hours, products, photos and contact details.</li><li>Review responses and monthly updates.</li></ul></div><div class="card"><h3>What you get</h3><ul class="list" style="margin-top:14px"><li>Calls, direction requests and website clicks per location.</li><li>A consistent Sherwin-Williams presence in local results.</li><li>A setup that scales if more locations open.</li></ul></div></div>
+</div></section>
+<section id="measure"><div class="wrap">
+  <div class="marker"><span>10</span><span>How we measure</span></div>
+  <h2 class="h2">Real numbers, <span class="t">then a clear answer.</span></h2>
+  <p class="sub">One dashboard during the pilot and one report at the end.</p>
+  <div class="grid g2" style="margin-top:40px"><div class="card"><h3>What we measure</h3><ul class="list" style="margin-top:14px"><li>Cost per lead and per visit, by segment and city.</li><li>Leads, quote requests, calls and direction requests.</li><li>Search visibility against the week-1 baseline.</li><li>Lead quality, reviewed with your team.</li></ul></div><div class="card" style="border-top:6px solid var(--perf)"><h3>The go / no-go report</h3><ul class="list" style="margin-top:14px"><li>Is there consumer demand in Colombia, and in which segments.</li><li>What it costs to reach it.</li><li>Should Colombia be the LatAm hub: yes, no, or not yet.</li><li>Recommended 2027 budget and team structure.</li></ul></div></div>
+</div></section>
+<section class="dark" id="timeline"><div class="wrap">
+  <div class="marker"><span>11</span><span>Timeline</span></div>
+  <h2 class="h2">Ninety days, <span class="t">month by month.</span></h2>
+  <div class="tl" style="margin-top:44px"><div class="card"><p class="step">Month 1</p><h3 style="margin-top:10px">Set up and launch</h3><ul class="list" style="margin-top:14px"><li>Access, tracking and week-1 search audit.</li><li>Landing pages live.</li><li>Google Business Profiles claimed and completed.</li><li>First campaigns running.</li></ul></div><div class="card"><p class="step">Month 2</p><h3 style="margin-top:10px">Test and learn</h3><ul class="list" style="margin-top:14px"><li>Segments and cities compared side by side.</li><li>Budget moves to what works.</li><li>SEO content published.</li><li>Mid-pilot review with your team.</li></ul></div><div class="card"><p class="step">Month 3</p><h3 style="margin-top:10px">Prove and decide</h3><ul class="list" style="margin-top:14px"><li>Best campaigns scaled to confirm the numbers.</li><li>Lead quality reviewed.</li><li>Go / no-go report delivered and presented.</li></ul></div></div>
+</div></section>
+<section class="green" id="investment"><div class="wrap">
+  <div class="marker"><span>12</span><span>Investment</span></div>
+  <h2 class="h2">90-Day Digital Pilot, <span class="t">one price.</span></h2>
+  <p class="price" style="margin-top:30px">$7,710 <small>USD, total for the 90-day pilot</small></p>
+  <div class="grid g2" style="margin-top:40px"><div class="card"><h3>What is included</h3><ul class="list" style="margin-top:14px"><li><span><b>Paid media management.</b> Meta, Google and TikTok.</span></li><li><span><b>Colombia landing pages.</b> Value included: USD $1,590.</span></li><li><span><b>SEO + GEO + Google Business Profile.</b></span></li><li><span><b>Go / no-go report</b> at the end of the pilot.</span></li><li><span>Optional: landing page admin panel, +USD 800</span></li></ul></div><div class="card"><h3>Payment</h3><ul class="list" style="margin-top:14px"><li><span>Three monthly payments of USD $2,570, one at the start of each month.</span></li><li><span>We invoice from the United States, in US dollars.</span></li><li><span><b>Ad spend is not included in the fee.</b> Sherwin-Williams pays it directly to each platform.</span></li></ul></div></div>
+  <div class="out" style="margin-top:18px"><h3>Recommended ad spend for the pilot</h3><p style="margin-top:10px">We will not put a number here until we can stand behind it. The week-1 audit gives us real costs per click in Colombia, and with them we recommend a range for the 90 days.</p><ul class="list" style="margin-top:14px"><li><span><b>By city.</b> One or two cities, each with its own budget so results can be compared.</span></li><li><span><b>By segment.</b> Professionals and contractors, DIY and industrial, each with enough budget to give a reliable cost per lead.</span></li><li><span><b>Total cost of the pilot</b> = the USD $7,710 fee + the ad spend you approve.</span></li></ul></div>
+</div></section>
+<section id="extra"><div class="wrap">
+  <div class="marker"><span>13</span><span>Outside this pilot</span></div>
+  <h2 class="h2">If you need more, <span class="t">we can take it on.</span></h2>
+  <div class="out" style="margin-top:40px"><p class="tag">Not part of this proposal · no pricing here</p><ul class="list" style="margin-top:14px"><li><span><b>Brand.</b> Brand creation and adaptation for the market.</span></li><li><span><b>Content.</b> Pieces for ads, social media and web.</span></li><li><span><b>Social media in Colombia.</b> Managed through local partners that we coordinate.</span></li></ul><p style="margin-top:18px">These are separate conversations, scoped and priced on their own.</p></div>
+</div></section>
+<section class="dark" id="next"><div class="wrap">
+  <div class="marker"><span>14</span><span>Next steps</span></div>
+  <h2 class="h2">Three steps <span class="t">to day one.</span></h2>  <div class="grid g3" style="margin-top:44px"><div class="card"><h3>1. A video call</h3><p>30 minutes to confirm markets, cities, segments and your decision timeline.</p></div><div class="card"><h3>2. Access</h3><p>Google Business Profiles, analytics, ad accounts and the people we coordinate with.</p></div><div class="card"><h3>3. Kickoff</h3><p>We start within 2 weeks of signing.</p></div></div>
+  <div class="ctas"><a class="btn" href="https://calendly.com/revupagencygroup-info/30min">Book the call</a><a class="btn o" href="https://revupagencygroup.com">revupagencygroup.com</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <img src="p/img/revup-for-light-bg.webp" alt="RevUp Agency Group" width="112" height="28">
+  <span class="mut">Confidential proposal for Sherwin-Williams · December 2026</span>
+</div></footer>
+<script>
+// rotating search queries in the hero
+(()=>{const q=["pintura para exteriores","pintura para fachadas bogotá","recubrimientos industriales","pintor profesional medellín","pintura epóxica para pisos"],e=document.getElementById("q");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;let i=0,n=q[0].length,d=-1;
+setInterval(()=>{n+=d;if(n<0){i=(i+1)%q.length;n=0;d=1}if(n>q[i].length+25)d=-1;e.textContent=q[i].slice(0,Math.min(n,q[i].length))},70)})();
+
+// phone demo: cycles the three segment landing pages; tabs are clickable
+(()=>{const d=[["Rinde más en cada obra.","Precios para pintores y contratistas, con asesoría técnica.","Pedir cotización →","#b4532a"],["Dale color a tu casa.","Elige tu color y encuentra dónde comprarlo cerca de ti.","Ver colores →","#3f6b5c"],["Protección que dura.","Recubrimientos para planta, estructura y pisos.","Hablar con un asesor →","#2f4a66"]],
+ph=document.getElementById("ph"),t=[...ph.querySelectorAll(".tabs button")],$=i=>document.getElementById(i);let i=0,tm;
+const go=n=>{i=n;t.forEach((b,k)=>b.setAttribute("aria-pressed",k==n));$("phh").textContent=d[n][0];$("phs").textContent=d[n][1];$("phb").textContent=d[n][2];ph.style.setProperty("--c",d[n][3])};
+const run=()=>{clearInterval(tm);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tm=setInterval(()=>go((i+1)%3),2800)};
+t.forEach((b,k)=>b.onclick=()=>{go(k);run()});run()})();
+</script>
+</body>
+</html>
